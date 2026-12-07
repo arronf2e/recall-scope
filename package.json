@@ -1,0 +1,9 @@
+{
+  "name": "recall-scope-deploy",
+  "private": true,
+  "type": "module",
+  "description": "Dry-run deploy helper for the RecallScope intelligent contract.",
+  "dependencies": {
+    "genlayer-js": "2.2.0"
+  }
+}
