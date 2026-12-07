@@ -8,9 +8,11 @@ Every bulletin in `examples/` and in the tests is a constructed fixture. None of
 
 ## Studio address
 
-**PENDING**
+Deployed on GenLayer Studio (studionet):
+[`0x6e169ed9ABEE64369f866B00Dcd3cbd75142795f`](https://explorer-studio.genlayer.com/address/0x6e169ed9ABEE64369f866B00Dcd3cbd75142795f).
+The deploying account is `0xEf047a1fEbD27E18CA8EF7Ab2C1f3f91B0d733a3`. Constructor arguments were `[]`. Transaction hashes are in `deploy/address.json`.
 
-No studionet deployment has been broadcast from this package. `deploy/address.json` records `"address": "PENDING"`.
+The studionet example pinned `kettle-4b` and attested constructed bulletins only. Attestation 1 against `examples/kettle-bulletin.txt` settled as `in_scope`. Attestation 2 against a constructed different-SKU bulletin settled as `out_of_scope` (`sku` excluded). Neither bulletin is a real recall.
 
 ## Consensus
 
@@ -111,4 +113,4 @@ The developer docs still publish that runner hash. PyPI's latest `genlayer-test`
 
 ## Tests
 
-`pytest -q` in this directory: 60 passed. `genvm-lint check contracts/recall_scope.py`: lint passed, validation passed. See `lint.txt`.
+`pytest -q` in this directory: 60 passed. `genvm-lint check contracts/recall_scope.py`: lint passed, validation passed. See `lint.txt`. Re-run on the operator box on 2026-12-07: 60 passed in 19.74s; lint and validation passed (16 methods).

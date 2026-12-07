@@ -1,6 +1,25 @@
 {
-  "address": "PENDING",
+  "address": "0x6e169ed9ABEE64369f866B00Dcd3cbd75142795f",
   "network": "studionet",
+  "explorer": "https://explorer-studio.genlayer.com/address/0x6e169ed9ABEE64369f866B00Dcd3cbd75142795f",
+  "deployer": "0xEf047a1fEbD27E18CA8EF7Ab2C1f3f91B0d733a3",
   "constructor_args": [],
-  "note": "PENDING. This package does not broadcast a deployment and does not create a wallet."
+  "tx": "0x1bc92f54104a19de34fc5cfcdcdf8539343ec16f4e1fd1fa64f626c5dd9482f2",
+  "example": {
+    "subject_id": "kettle-4b",
+    "label": "Constructed fixtures. Not a real product recall.",
+    "pin_subject": "0x3cbad485274b3580285eb7f7dd95d48e9dada6ff790b7f2da0d70749ff5ba0b9",
+    "submit_text_in_scope": "0x2b92f5b2c11c2f883fb96d64eccd3b6ada6af5c032cdf5a0cc59f53d4658475f",
+    "attest_text_v1": "0x27b93ee24dffbf1ce47aedf37bf52cb7fe38b3e9ca0d6a7a952fa406348074e9",
+    "attest_v1_disposition": "in_scope",
+    "attest_v1_reason": "bulletin covers the pinned product",
+    "submit_text_out_of_scope": "0xec80c6f2428189afa4a1de04d6d6350f3c959e7e86afa08e07b7f10135754c65",
+    "attest_text_v2": "0x1ff67d368b408b2456e54c006efa58b4a39f3ff8e144968df0dc3fc42b8942e7",
+    "attest_v2_disposition": "out_of_scope",
+    "attest_v2_reason": "listed identifiers exclude the pin",
+    "attest_v2_excluded": [
+      "sku"
+    ]
+  },
+  "note": "Filled after the studionet deployment and example writes. Bulletins are constructed fixtures, not real recalls."
 }
